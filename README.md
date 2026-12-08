@@ -1,4 +1,3 @@
-
 # 💰 Finance Manager
 
 Sistema desktop de gerenciamento financeiro pessoal desenvolvido em Java, com o objetivo de facilitar o controle de receitas, despesas e organização financeira.
@@ -68,6 +67,24 @@ O Hibernate está configurado para atualizar automaticamente a estrutura das tab
 ## 🎯 Objetivo
 
 Este projeto foi desenvolvido como parte da minha evolução acadêmica e profissional em Ciência da Computação, colocando em prática conhecimentos de Java, Programação Orientada a Objetos, desenvolvimento desktop, persistência de dados e arquitetura de software.
+
+## 📸 Screenshots
+
+### Visão Geral
+![Dashboard](screenshots/dashboard.png)
+
+### Movimentações
+![Movimentações](screenshots/movimentacoes.png)
+
+### Categorias
+![Categorias](screenshots/categorias.png)
+
+### Relatórios
+![Relatórios](screenshots/relatorios.png)
+
+### Configurações
+![Configurações](screenshots/configuracoes.png)
+
 
 ---
 
