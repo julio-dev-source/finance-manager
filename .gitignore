@@ -1,0 +1,16 @@
+# Arquivos compilados e temporários
+target/
+*.class
+
+# Configurações locais do Eclipse
+.settings/
+.classpath
+.project
+
+# Configurações locais do banco de dados
+src/main/resources/hibernate.cfg.xml
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
